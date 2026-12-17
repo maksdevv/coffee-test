@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AROMA COFFEE — Кава, яка створює настрій | Ірпінь</title>
+  <meta name="description" content="AROMA COFFEE — преміальна specialty-кав'ярня в Ірпені. Авторські напої, свіжообсмажена кава, домашні десерти та затишна атмосфера. Демонстраційний сайт.">
+  <meta name="theme-color" content="#211812">
+  <meta property="og:title" content="AROMA COFFEE — Кава, яка створює настрій">
+  <meta property="og:description" content="Преміальна specialty-кав'ярня в Ірпені. Демонстраційний сайт.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="AROMA COFFEE — на головну">
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".55"/>
+          <g transform="translate(24 24) rotate(-35)">
+            <ellipse rx="10" ry="15" fill="currentColor"/>
+            <path d="M0 -14 C-6 -5 6 5 0 14" fill="none" stroke="#211812" stroke-width="2.4" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <span class="logo__text">AROMA <em>COFFEE</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home">Головна</a></li>
+          <li><a class="nav__link" href="#menu">Меню</a></li>
+          <li><a class="nav__link" href="#about">Про нас</a></li>
+          <li><a class="nav__link" href="#gallery">Галерея</a></li>
+          <li><a class="nav__link" href="#contacts">Контакти</a></li>
+        </ul>
+        <a class="btn btn--small btn--caramel nav__cta" href="tel:+380000000000">
+          <span>Подзвонити</span>
+        </a>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <img class="hero__bg" id="heroBg" src="assets/img/hero.svg" alt="" width="1920" height="1080" fetchpriority="high">
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <p class="eyebrow reveal"><span></span> Specialty Coffee · Ірпінь</p>
+        <h1 class="hero__title reveal" style="--d:.08s">Кава, яка <em>створює настрій</em></h1>
+        <p class="hero__lead reveal" style="--d:.16s">
+          AROMA COFFEE — місце, де кожна чашка починається зі свіжообсмаженого зерна,
+          а закінчується теплою посмішкою. Заходьте на улюблений напій і залишайтеся на довше.
+        </p>
+        <div class="hero__actions reveal" style="--d:.24s">
+          <a class="btn btn--caramel" href="#menu"><span>Переглянути меню</span><i class="btn__arrow" aria-hidden="true">→</i></a>
+          <a class="btn btn--ghost" href="#contacts"><span>Знайти нас</span></a>
+        </div>
+        <ul class="hero__facts reveal" style="--d:.34s">
+          <li><strong>Specialty</strong><span>зерно</span></li>
+          <li><strong>Свіжий</strong><span>обсмаж</span></li>
+          <li><strong>08–21</strong><span>щодня</span></li>
+        </ul>
+      </div>
+
+      <a class="scroll-hint" href="#menu" aria-label="Прокрутити до меню"><span></span></a>
+
+      <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 64 C240 120 480 0 720 40 C960 80 1200 120 1440 48 L1440 120 L0 120Z" fill="#F3EBDD"/>
+      </svg>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Specialty кава</span><i>✦</i><span>Авторські напої</span><i>✦</i><span>Домашні десерти</span><i>✦</i><span>Затишна атмосфера</span><i>✦</i>
+        <span>Specialty кава</span><i>✦</i><span>Авторські напої</span><i>✦</i><span>Домашні десерти</span><i>✦</i><span>Затишна атмосфера</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ MENU ============ -->
+    <section class="section section--cream menu" id="menu">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow eyebrow--dark"><span></span> Наше меню</p>
+          <h2 class="section__title">Смак, який хочеться <em>повторити</em></h2>
+          <p class="section__lead">Чотири категорії — від класичного еспресо до авторських напоїв сезону. Ціни вказано у гривнях.</p>
+        </header>
+
+        <div class="tabs reveal" role="tablist" aria-label="Категорії меню">
+          <button class="tab is-active" role="tab" id="tab-classic" aria-selected="true" aria-controls="panel-classic" data-target="classic" type="button">Класична кава</button>
+          <button class="tab" role="tab" id="tab-signature" aria-selected="false" aria-controls="panel-signature" data-target="signature" tabindex="-1" type="button">Авторські напої</button>
+          <button class="tab" role="tab" id="tab-cold" aria-selected="false" aria-controls="panel-cold" data-target="cold" tabindex="-1" type="button">Холодна кава</button>
+          <button class="tab" role="tab" id="tab-dessert" aria-selected="false" aria-controls="panel-dessert" data-target="dessert" tabindex="-1" type="button">Десерти</button>
+        </div>
+
+        <!-- Класична -->
+        <div class="menu__panel is-active" role="tabpanel" id="panel-classic" aria-labelledby="tab-classic">
+          <article class="card">
+            <div class="card__media"><img src="assets/img/espresso.svg" alt="Еспресо в білій чашці, вигляд зверху" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Еспресо</h3><span class="price">45 грн</span></div>
+              <p>Насичений, з щільною карамельною кремою та шоколадним післясмаком. Основа всіх наших напоїв.</p><span class="chip">Класика</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/americano.svg" alt="Американо в чашці, вигляд зверху" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Американо</h3><span class="price">50 грн</span></div>
+              <p>Подвійний еспресо з гарячою водою. Чистий смак, м'яка гіркота й ніжні нотки какао.</p><span class="chip">Класика</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/cappuccino.svg" alt="Капучино з латте-артом у формі серця" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Капучино</h3><span class="price">65 грн</span></div>
+              <p>Еспресо, оксамитове молоко та щедра шапка щільної пінки. Ідеальний баланс для ранку.</p><span class="chip chip--hot">Хіт</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/latte.svg" alt="Лате з малюнком-розеттою" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Лате</h3><span class="price">70 грн</span></div>
+              <p>Ніжний молочний напій з м'яким кавовим характером і акуратним латте-артом від бариста.</p><span class="chip">Класика</span></div>
+          </article>
+        </div>
+
+        <!-- Авторські -->
+        <div class="menu__panel" role="tabpanel" id="panel-signature" aria-labelledby="tab-signature" hidden>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/raf.svg" alt="Раф-кава з вершковою пінкою" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Раф</h3><span class="price">85 грн</span></div>
+              <p>Вершки, ванільний цукор та еспресо, збиті разом у шовковисту текстуру. Наш найулюбленіший солодкий напій.</p><span class="chip chip--hot">Хіт</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/lavender-raf.svg" alt="Лавандовий раф з квітами лаванди" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Лавандовий раф</h3><span class="price">95 грн</span></div>
+              <p>Класичний раф із квітковим сиропом лаванди. Повітряний, ароматний і трохи романтичний.</p><span class="chip chip--new">Новинка</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/salted-caramel.svg" alt="Кава з солоною карамеллю" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Солона карамель</h3><span class="price">90 грн</span></div>
+              <p>Лате з домашньою карамеллю та краплею морської солі. Солодко, глибоко, трохи пустотливо.</p><span class="chip">Авторський</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/flat-white.svg" alt="Медовий флет вайт з латте-артом" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Медовий флет вайт</h3><span class="price">85 грн</span></div>
+              <p>Подвійний ристретто, оксамитове молоко й ложка квіткового меду. Концентрований і м'який.</p><span class="chip">Сезонне</span></div>
+          </article>
+        </div>
+
+        <!-- Холодна -->
+        <div class="menu__panel" role="tabpanel" id="panel-cold" aria-labelledby="tab-cold" hidden>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/iced-latte.svg" alt="Айс-лате в високій склянці з льодом" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Айс-лате</h3><span class="price">80 грн</span></div>
+              <p>Холодне молоко, лід і подвійний еспресо: три шари смаку, які приємно змішувати соломинкою.</p><span class="chip chip--hot">Хіт</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/cold-brew.svg" alt="Колд брю зі склянки з льодом" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Колд брю</h3><span class="price">85 грн</span></div>
+              <p>Кава холодного заварювання, яку ми готуємо понад 12 годин. Гладка, без кислинки, з відтінком шоколаду.</p><span class="chip">Холодного заварювання</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/espresso-tonic.svg" alt="Еспресо-тонік зі скибкою лимона" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Еспресо-тонік</h3><span class="price">85 грн</span></div>
+              <p>Тонік, лід, свіжий лимон та шот еспресо. Бадьорить краще за будь-який літній вітерець.</p><span class="chip chip--new">Новинка</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/frappe.svg" alt="Фраппе зі збитими вершками" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Фраппе</h3><span class="price">90 грн</span></div>
+              <p>Збита крижана кава з молоком і карамельним топінгом під шапкою вершків. Майже десерт.</p><span class="chip">Сезонне</span></div>
+          </article>
+        </div>
+
+        <!-- Десерти -->
+        <div class="menu__panel" role="tabpanel" id="panel-dessert" aria-labelledby="tab-dessert" hidden>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/cheesecake.svg" alt="Шматок чізкейка з ягідним соусом" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Чізкейк</h3><span class="price">95 грн</span></div>
+              <p>Вершковий Нью-Йорк на пісочній основі з ягідним соусом. Ідеальна пара до американо.</p><span class="chip chip--hot">Хіт</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/croissant.svg" alt="Круасан на тарілці" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Круасан</h3><span class="price">65 грн</span></div>
+              <p>Масляний, хрусткий зовні й повітряний усередині. Випікається щоранку.</p><span class="chip">Свіжа випічка</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/brownie.svg" alt="Шоколадне брауні з цукровою пудрою" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Брауні</h3><span class="price">75 грн</span></div>
+              <p>Щільне шоколадне брауні з хрусткою скоринкою та вологою серединкою.</p><span class="chip">Для шоколадоманів</span></div>
+          </article>
+          <article class="card">
+            <div class="card__media"><img src="assets/img/tart.svg" alt="Ягідний тарт, вигляд зверху" width="800" height="600" loading="lazy"></div>
+            <div class="card__body"><div class="card__row"><h3>Ягідний тарт</h3><span class="price">90 грн</span></div>
+              <p>Хрустка пісочна основа, ванільний крем і свіжі ягоди. Легкий фінал будь-якого візиту.</p><span class="chip chip--new">Новинка</span></div>
+          </article>
+        </div>
+
+        <p class="menu__note">Ціни та позиції меню демонстраційні. Запитуйте у бариста про сезонні новинки.</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--dark about" id="about">
+      <svg class="wave wave--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L1440 0 L1440 56 C1200 120 960 8 720 56 C480 104 240 0 0 72Z" fill="#F3EBDD"/>
+      </svg>
+      <div class="container about__grid">
+        <div class="about__photos reveal">
+          <figure class="ph ph--a"><img src="assets/img/about-beans.svg" alt="Свіжообсмажені кавові зерна" width="900" height="1100" loading="lazy"></figure>
+          <figure class="ph ph--b"><img src="assets/img/about-cup.svg" alt="Чашка капучино з парою" width="900" height="700" loading="lazy"></figure>
+          <figure class="ph ph--c"><img src="assets/img/about-pourover.svg" alt="Приготування кави методом пуровер" width="900" height="700" loading="lazy"></figure>
+          <div class="about__badge" aria-hidden="true"><strong>100%</strong><span>любові<br>до кави</span></div>
+        </div>
+
+        <div class="about__text">
+          <p class="eyebrow reveal"><span></span> Про нас</p>
+          <h2 class="section__title reveal" style="--d:.06s">Історія, яка <em>пахне кавою</em></h2>
+          <p class="reveal" style="--d:.12s">
+            AROMA COFFEE народилась з простої ідеї: зробити місце, куди хочеться повертатися. Ми ретельно
+            обираємо зерно в невеликих партіях, обсмажуємо його так, щоб розкрити природну солодкість,
+            і готуємо кожну чашку вручну: без поспіху та компромісів.
+          </p>
+          <p class="reveal" style="--d:.18s">
+            Наші бариста люблять свою справу і залюбки розкажуть про походження зерна, допоможуть
+            підібрати напій під настрій і запропонують десерт, який його підкреслить.
+          </p>
+          <ul class="features">
+            <li class="reveal" style="--d:.24s">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 3 6 7 4 11s-6 5-8 3-1-7 4-14z"/><path d="M12 21c0-5 1-8 4-11"/></svg>
+              </span>
+              <div><h3>Якісне зерно</h3><p>Спеціально відібрані партії та свіжий обсмаж: смак без гіркоти й компромісів.</p></div>
+            </li>
+            <li class="reveal" style="--d:.30s">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V9l9-6 9 6v11"/><path d="M9 20v-6h6v6"/></svg>
+              </span>
+              <div><h3>Затишна атмосфера</h3><p>Тепле світло, м'які крісла й тиха музика. Тут легко працювати, мріяти та зустрічатися.</p></div>
+            </li>
+            <li class="reveal" style="--d:.36s">
+              <span class="features__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></svg>
+              </span>
+              <div><h3>Любов до кави</h3><p>Для нас це не просто робота. Ми вкладаємо увагу в кожну деталь, від помелу до подачі.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section section--cream gallery" id="gallery">
+      <svg class="wave wave--top wave--dark" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L1440 0 L1440 40 C1160 112 940 8 700 60 C460 112 240 8 0 64Z" fill="#211812"/>
+      </svg>
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow eyebrow--dark"><span></span> Наш простір</p>
+          <h2 class="section__title">Місце, де <em>хочеться бути</em></h2>
+          <p class="section__lead">Інтер'єр, бариста за роботою, апарат, десерти й латте-арт. Натисніть на кадр, щоб збільшити.</p>
+        </header>
+
+        <div class="gallery__grid">
+          <button class="gitem gitem--wide reveal" type="button" data-full="assets/img/gallery-interior.svg" data-caption="Інтер'єр кав'ярні: тепле світло та затишні столики">
+            <img src="assets/img/gallery-interior.svg" alt="Інтер'єр кав'ярні з лампами та полицями" width="1400" height="900" loading="lazy">
+            <span class="gitem__cap"><small>Інтер'єр</small>Тепле світло та дерево</span>
+          </button>
+          <button class="gitem gitem--tall reveal" style="--d:.08s" type="button" data-full="assets/img/gallery-barista.svg" data-caption="Бариста за роботою: молоко, пара та сфокусований погляд">
+            <img src="assets/img/gallery-barista.svg" alt="Бариста спінює молоко для кави" width="1000" height="1000" loading="lazy">
+            <span class="gitem__cap"><small>Бариста</small>Робота з душею</span>
+          </button>
+          <button class="gitem reveal" style="--d:.04s" type="button" data-full="assets/img/gallery-machine.svg" data-caption="Професійна кавомашина: основа стабільного смаку">
+            <img src="assets/img/gallery-machine.svg" alt="Професійна кавомашина з двома чашками еспресо" width="1100" height="800" loading="lazy">
+            <span class="gitem__cap"><small>Приготування</small>Кавомашина</span>
+          </button>
+          <button class="gitem reveal" style="--d:.1s" type="button" data-full="assets/img/gallery-latte-art.svg" data-caption="Латте-арт: розетта вручну">
+            <img src="assets/img/gallery-latte-art.svg" alt="Латте-арт у вигляді розетти" width="900" height="700" loading="lazy">
+            <span class="gitem__cap"><small>Приготування</small>Латте-арт</span>
+          </button>
+          <button class="gitem reveal" style="--d:.06s" type="button" data-full="assets/img/gallery-desserts.svg" data-caption="Вітрина з десертами власного виробництва">
+            <img src="assets/img/gallery-desserts.svg" alt="Вітрина з десертами та випічкою" width="1000" height="800" loading="lazy">
+            <span class="gitem__cap"><small>Десерти</small>Свіжа вітрина щодня</span>
+          </button>
+          <button class="gitem reveal" style="--d:.12s" type="button" data-full="assets/img/tart.svg" data-caption="Ягідний тарт: хрустка основа та ніжний крем">
+            <img src="assets/img/tart.svg" alt="Ягідний тарт на тарілці" width="800" height="600" loading="lazy">
+            <span class="gitem__cap"><small>Десерти</small>Ягідний тарт</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section section--choc reviews" id="reviews">
+      <svg class="wave wave--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L1440 0 L1440 60 C1200 20 960 120 720 70 C480 20 240 100 0 50Z" fill="#F3EBDD"/>
+      </svg>
+      <div class="container">
+        <header class="section__head section__head--light reveal">
+          <p class="eyebrow"><span></span> Відгуки гостей</p>
+          <h2 class="section__title">Що кажуть <em>наші гості</em></h2>
+          <p class="notice"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+            Демонстраційні відгуки: вигадані тексти та імена для показу дизайну. Це не відгуки реальних клієнтів.</p>
+        </header>
+
+        <div class="reviews__grid">
+          <figure class="review reveal">
+            <span class="review__demo">Демо-відгук</span>
+            <div class="stars" role="img" aria-label="Оцінка 5 з 5">★★★★★</div>
+            <blockquote>Капучино тут — як маленька відпустка посеред робочого дня. М'яка пінка, насичений смак, а ще дуже тепла атмосфера.</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">О</span><div><strong>Олена К.</strong><small>Постійна гостя</small></div></figcaption>
+          </figure>
+          <figure class="review reveal" style="--d:.1s">
+            <span class="review__demo">Демо-відгук</span>
+            <div class="stars" role="img" aria-label="Оцінка 5 з 5">★★★★★</div>
+            <blockquote>Лавандовий раф — відкриття! Не надто солодкий, ароматний. Чізкейк теж вдався: беру кожного разу.</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">М</span><div><strong>Максим Д.</strong><small>Любить авторські напої</small></div></figcaption>
+          </figure>
+          <figure class="review reveal" style="--d:.2s">
+            <span class="review__demo">Демо-відгук</span>
+            <div class="stars" role="img" aria-label="Оцінка 4 з 5">★★★★<span>★</span></div>
+            <blockquote>Зручно працювати з ноутбуком: тихо, світло, усміхнені бариста. Колд брю дуже сподобався. Хотілося б більше розеток.</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">І</span><div><strong>Ірина В.</strong><small>Працює віддалено</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTS ============ -->
+    <section class="section section--cream contacts" id="contacts">
+      <svg class="wave wave--top wave--choc" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L1440 0 L1440 52 C1180 118 980 10 720 64 C460 118 220 10 0 60Z" fill="#38271F"/>
+      </svg>
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow eyebrow--dark"><span></span> Контакти</p>
+          <h2 class="section__title">Чекаємо на вас <em>в Ірпені</em></h2>
+          <p class="section__lead">Заходьте без запису. А якщо маєте питання, напишіть нам.</p>
+        </header>
+
+        <div class="contacts__grid">
+          <div class="contacts__info reveal">
+            <ul class="info">
+              <li>
+                <span class="info__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+                <div><small>Адреса</small><p>м. Ірпінь, вул. Центральна, 15</p></div>
+              </li>
+              <li>
+                <span class="info__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+                <div><small>Телефон</small><p><a href="tel:+380000000000">+380 00 000 00 00</a></p></div>
+              </li>
+              <li>
+                <span class="info__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div><small>Графік роботи</small><p>Щодня 08:00–21:00 <span class="status" id="openStatus" hidden></span></p></div>
+              </li>
+            </ul>
+
+            <div class="map" aria-hidden="true">
+              <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">
+                <rect width="400" height="220" fill="#e9dfcb"/>
+                <g stroke="#f7f1e4" stroke-width="14" fill="none" stroke-linecap="round">
+                  <path d="M-10 150 C80 120 140 190 230 140 S360 90 420 110"/>
+                  <path d="M120 -10 C140 60 100 120 150 230"/>
+                  <path d="M280 -10 C260 60 300 120 270 230"/>
+                </g>
+                <g stroke="#d6c7a8" stroke-width="3" fill="none"><path d="M0 60 H400"/><path d="M0 190 H400"/><path d="M60 0 V220"/><path d="M350 0 V220"/></g>
+                <rect x="170" y="30" width="70" height="46" rx="6" fill="#d9cdb2"/><rect x="300" y="150" width="60" height="50" rx="6" fill="#d9cdb2"/><rect x="20" y="150" width="70" height="40" rx="6" fill="#cfe0b5"/>
+              </svg>
+              <div class="map__pin"><span></span><svg viewBox="0 0 24 32" width="34" height="44"><path d="M12 0C5.400 0 0 5.300 0 12c0 9 12 20 12 20s12-11 12-20C24 5.300 18.600 0 12 0z" fill="#B98755"/><circle cx="12" cy="12" r="5" fill="#211812"/></svg></div>
+            </div>
+
+            <div class="info__actions">
+              <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%86%D1%80%D0%BF%D1%96%D0%BD%D1%8C%2C%20%D0%B2%D1%83%D0%BB.%20%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%2C%2015" target="_blank" rel="noopener noreferrer"><span>Відкрити в Google Maps</span><i class="btn__arrow" aria-hidden="true">↗</i></a>
+              <a class="btn btn--outline" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><i class="btn__arrow" aria-hidden="true">↗</i></a>
+            </div>
+          </div>
+
+          <div class="contacts__form reveal" style="--d:.1s">
+            <form class="form" id="contactForm" novalidate>
+              <h3>Напишіть нам</h3>
+              <p class="form__demo"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.500v.01"/></svg>
+                <span>Демонстраційна форма: дані нікуди не надсилаються.</span></p>
+
+              <div class="field">
+                <label for="name">Ім'я</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Як до вас звертатись?" required minlength="2" aria-describedby="name-err">
+                <span class="field__err" id="name-err" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="contact">Телефон або e-mail</label>
+                <input type="text" id="contact" name="contact" autocomplete="email" inputmode="email" placeholder="+380… або name@email.com" required aria-describedby="contact-err">
+                <span class="field__err" id="contact-err" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="topic">Тема</label>
+                <select id="topic" name="topic">
+                  <option>Питання про меню</option>
+                  <option>Бронювання столика</option>
+                  <option>Святкування та події</option>
+                  <option>Співпраця</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="4" placeholder="Розкажіть, чим можемо допомогти…" required minlength="10" maxlength="600" aria-describedby="message-err"></textarea>
+                <span class="field__err" id="message-err" role="alert"></span>
+              </div>
+              <div class="field field--check">
+                <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-err">
+                <label for="consent">Розумію, що це демонстраційна форма і дані нікуди не передаються</label>
+                <span class="field__err" id="consent-err" role="alert"></span>
+              </div>
+
+              <button class="btn btn--caramel btn--block" type="submit" id="submitBtn">
+                <span class="btn__label">Надіслати (демо)</span>
+                <span class="spinner" aria-hidden="true"></span>
+              </button>
+              <div class="form__result" id="formResult" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo logo--footer" aria-label="AROMA COFFEE — на початок">
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".55"/>
+          <g transform="translate(24 24) rotate(-35)"><ellipse rx="10" ry="15" fill="currentColor"/><path d="M0 -14 C-6 -5 6 5 0 14" fill="none" stroke="#211812" stroke-width="2.4" stroke-linecap="round"/></g>
+        </svg>
+        <span class="logo__text">AROMA <em>COFFEE</em></span>
+      </a>
+      <ul class="footer__nav">
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#about">Про нас</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+      <p class="footer__note">
+        © <span id="year">2026</span> AROMA COFFEE. Демонстраційний сайт: адреса, телефон, ціни та відгуки вигадані.
+        Зображення — векторні ілюстрації-заглушки, які легко замінити фотографіями.
+      </p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Нагору">↑</button>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Перегляд зображення" hidden>
+    <button class="lightbox__close" type="button" aria-label="Закрити" data-lb="close">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Попереднє" data-lb="prev">‹</button>
+    <figure class="lightbox__fig">
+      <img id="lbImg" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Наступне" data-lb="next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
